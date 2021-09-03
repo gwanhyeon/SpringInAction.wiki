@@ -18,8 +18,18 @@
 
 @Configuration 애노태이션은 각 빈을 스프링 애플리케이션 컨텍스트에 제공하는 구성 클래스라는 것을 스프링에게 알려준다. 구성 클래스의 메서드에는 @Bean 애노테이션이 지정되어 있으며 각 메서드에서 반환되는 객체가 애플리케이션 컨텍스트의 빈으로 추가되어야 한다는 것을 나타낸다.
 
-번외로, 각 빈의 id가 각 빈을 정의하는 메서드 이름과 같다.
+```java
+@Configuration
+public class ServiceConfiguration {
+   @Bean
+   public InventoryService inventoryService(){
+       return new InventoryService();
+   }
+}
+.....
+```
 
+번외로, 각 빈의 id가 각 빈을 정의하는 메서드 이름과 같다.
 
 > xml방식과 뭐가 다를까?
 
@@ -32,20 +42,6 @@
 
 
 
-
-
-
-```java
-@Configuration
-public class ServiceConfiguration {
-   @Bean
-   public InventoryService inventoryService(){
-       return new InventoryService();
-   }
-}
-
-.....
-```
 
 
 
