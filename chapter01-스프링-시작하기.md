@@ -41,6 +41,8 @@ public class ServiceConfiguration {
 
 # 1.2 스프링 애플리케이션 초기 설정하기 
 
+스프링 Initializer RST API를 사용하는 브라우저 기반의 웹 애플리케이션을 사용하여 프로젝트를 생성할 것이다.
+
 
 
 
